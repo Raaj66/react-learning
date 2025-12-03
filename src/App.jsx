@@ -119,6 +119,11 @@ const rows = [
 export default function BasicTable() {
   return (
     <>
+    <AppBar position='static'>
+      <Toolbar>
+        <h1>User table</h1>
+      </Toolbar>
+    </AppBar>
     <TableContainer component={Paper} sx={{ height: 500 }}>
       <Table sx={{ minWidth: 650 }} aria-label="simple table" stickyHeader>
         <TableHead >
